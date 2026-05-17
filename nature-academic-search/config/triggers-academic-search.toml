@@ -1,0 +1,4 @@
+[academic-search]
+trigger = ["查文献", "搜论文", "检索", "导入EndNote", "导出RIS", "检查参考文献", "验证DOI", "验证引用", "相关文献", "找类似论文", "SSCI", "CSSCI", "中文核心", "北大核心", "去重", "search papers", "find articles", "academic search", "literature search", "verify references", "check DOI", "verify citations", "download citation", "export .ris", "BibTeX", "DOI", "社科文献", "经济学文献", "政治学文献", "社会学文献", "心理学文献", "文献综述"]
+priority = 5
+suppress_active_skills = ["lit-process"]

@@ -1,0 +1,10 @@
+[crossref]
+mailto = ""  # Set your email here for CrossRef polite pool
+timeout = 15
+
+[semantic_scholar]
+api_key = ""  # Set SEMANTIC_SCHOLAR_API_KEY env var for higher rate limits
+
+[general]
+default_rows = 5
+max_rows = 50

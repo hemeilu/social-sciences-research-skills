@@ -1,0 +1,35 @@
+{
+  "skill_name": "nature-citation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把这段文字自动分段并给出SSCI期刊引用，导出Zotero RDF格式和HTML可视化：社会资本理论认为，个体通过社会网络获取的资源能够显著影响其经济地位和社会流动性。近年来实证研究表明，弱关系在求职过程中发挥的作用因文化背景而异。",
+      "expected_output": "Segments the text, maps each segment to citation candidates from SSCI journals, exports references.rdf, and provides an HTML visualization that can download selected references as ENW, RIS, or Zotero RDF.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "只看经济学顶刊，把下面这一段按长度分段，给我文本和引用的对应关系，方便插入论文：minimum wage increases lead to modest reductions in employment among low-skilled workers. However, recent studies using regression discontinuity designs suggest the disemployment effects are smaller than previously estimated.",
+      "expected_output": "Restricts scope to economics top journals (AER, QJE, JPE, etc.) and produces a segment-reference correspondence table with SSCI index verification.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Find SSCI references for: democratic institutions constrain executive power and reduce corruption. Export RIS for EndNote.",
+      "expected_output": "Restricts to SSCI political science journals (APSR, AJPS, JOP), treats the claim as a segment, and exports RIS without fabricating missing metadata.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "给我一个社会科学引用导出，用户要自己选择下载 ENW、RIS 还是 Zotero RDF，并且先按年份筛选再勾选参考文献。需要标注每篇文献的SSCI/CSSCI收录状态。",
+      "expected_output": "Produces the citation browser HTML with year filters, selectable references with index-level labels (SSCI/A&HCI/CSSCI/需核验), and downloadable ENW/RIS/Zotero RDF exports.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "帮我做一个关于青少年网络欺凌的文献综述，需要区分经典理论文献、近五年研究、国内研究、国外研究、理论研究、实证研究、争议与不足、未来研究方向。",
+      "expected_output": "Produces a structured literature review with all eight categories populated from SSCI and CSSCI sources, with index verification for each cited journal.",
+      "files": []
+    }
+  ]
+}
